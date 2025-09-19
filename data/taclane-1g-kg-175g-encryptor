@@ -1,0 +1,687 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="VIcurrentDateTime" content="638441696273619000" />
+    <meta name="VirtualFolder" content="/" />
+
+    
+
+<title>TACLANE-1G (KG-175G) Encryptor - General Dynamics Mission Systems</title>
+
+<meta name="title" content="TACLANE-1G (KG-175G) Encryptor - General Dynamics Mission Systems" />
+<meta name="description" content="GD has developed the TACLANE-1G (KG-175G). The TACLANE-1G is a smaller, more power efficient 1 Gb/s high-speed and Cyber-Defense-capable network encryptor." />
+
+
+
+<link rel="canonical" href="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-1g-kg-175g-encryptor" />
+
+<meta property="og:title" content="TACLANE-1G (KG-175G) Encryptor - General Dynamics Mission Systems">
+<meta property="og:description" content="GD has developed the TACLANE-1G (KG-175G). The TACLANE-1G is a smaller, more power efficient 1 Gb/s high-speed and Cyber-Defense-capable network encryptor.">
+<meta property="og:url" content="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-1g-kg-175g-encryptor">
+
+
+
+
+
+
+
+
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/-/media/General-Dynamics/Global-Components/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/-/media/General-Dynamics/Global-Components/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/-/media/General-Dynamics/Global-Components/favicons/favicon-16x16.png">
+    <link rel="manifest" href="/-/media/General-Dynamics/Global-Components/favicons/manifest.json">
+    <link rel="mask-icon" href="/-/media/General-Dynamics/Global-Components/favicons/safari-pinned-tab.svg" color="#5bbad5">
+        <link rel="shortcut icon" href="/-/media/general-dynamics/global-components/images/general-dynamics_capsule-logo.ashx" />
+    <meta name="msapplication-config" content="/-/media/General-Dynamics/Global-Components/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+
+
+    
+
+<!-- Google Tag Manager -->
+<!-- End Google Tag Manager -->
+
+
+
+
+    
+
+    
+
+
+    
+    
+
+</head>
+<body>
+    
+
+
+
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PVPQKV" height="0" width="0" style="display: none; visibility: hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+<div id="my-page">
+    <div class="main">
+        <header class="primary-nav__header">
+            <div class="centered-width">
+                
+                
+    <div class="brand-logo">
+<a href="/" title="General Dynamics Mission Systems Homepage" ><img src="/-/media/general-dynamics/global-components/images/gdms-logo-blue.ashx?h=147&amp;w=1000&amp;la=en&amp;hash=0E137A24E2CF2F1C41B2232E5725FDEC" height="147" width="1000" alt="General Dynamics Mission Systems Logo" /></a>    </div>
+
+                
+
+<nav class="primary-nav js-navigation-results" id="primary-nav" data-endpoint="/API/Global/NavigationSearch" data-path="{7563C609-754F-47D9-B72B-85FA0AA4BC8C}" data-callback="updatePrimaryNav">
+</nav>
+
+            </div>
+
+            <div class="blue-stripe">
+                <div class="centered">
+                    <a href="#primary-nav" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </a>
+                    <form role="search" method="get" class="search-form" id="search-form" action="/Search" data-templates="[&quot;77d93de0-0814-4d32-b663-9459245da5f0&quot;,&quot;37b3743e-c742-4ad9-8516-9a4f8805f510&quot;,&quot;77ddc986-1b76-446f-afe9-6623aac0e7cf&quot;,&quot;fe5c5f99-869f-4aae-b307-79131bc48ef8&quot;,&quot;2e6e7690-64de-4eeb-9ce7-e61f9cd49252&quot;,&quot;d47eace3-fb7c-4722-8076-7062e96d47b6&quot;,&quot;fcceba8b-46c8-41f9-a05f-f72a98163766&quot;,&quot;8853249e-8375-4f53-b189-d5e793700c2b&quot;,&quot;65366986-5902-4503-a547-1356d7ddcddc&quot;,&quot;854a7c1b-c513-4928-8660-591ec3d2f1d4&quot;,&quot;5a34db38-c7f4-49d5-ac1f-919dda2ff300&quot;,&quot;48f7666c-a0d7-4b2c-bd21-f9d7714b3524&quot;,&quot;23cd6b72-918a-447f-a615-3cab232b9691&quot;,&quot;557cb3fd-2e91-4f85-991b-5d44424270f6&quot;,&quot;b72c3e39-7ad1-404d-b045-edf5a8cebf6b&quot;]">
+    <fieldset class="search-field__wrapper">
+        <label for="s" class="is-announced">Search for:</label>
+        <input type="search" class="search-field" placeholder="search" value="" name="s" id="s" autocomplete="off">
+        <input type="image" class="search-submit" alt="Submit Search" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAUCAYAAABiS3YzAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQyIDc5LjE2MDkyNCwgMjAxNy8wNy8xMy0wMTowNjozOSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIChXaW5kb3dzKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo1MDE1NTM1OEJENzQxMUU3ODMzODgwNUUwMUNEMjdERiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDo1MDE1NTM1OUJENzQxMUU3ODMzODgwNUUwMUNEMjdERiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOjUwMTU1MzU2QkQ3NDExRTc4MzM4ODA1RTAxQ0QyN0RGIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjUwMTU1MzU3QkQ3NDExRTc4MzM4ODA1RTAxQ0QyN0RGIi8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+XeG+hAAAAdBJREFUeNqk1U1IVFEYxvFzY/pQwkghEN1JY5SlhEkNoRNZblxFH6QLdSU0K4XUhcsWaYsWorhKXSl9LHJRUJtqETIICQalrQQ/NqILMW2UGf9neGYYLvfK3HzhxxzuzDxz7j3nPeNca7hjXBXCfdxDBKXYxSI+Ywy/jEfFv3xKvx5zXb+Bn5jEA5TpM4WowVO9/wpFxqdyQx/jKyqxgBjCKEAJGjCCPXTgG84cFlqHcRzHIKoU8Ee3vqGQmGb8G9V453G36QsOhnECL9GLfeNfNtAuxBpuo80r9DpqsYJ+k18to0/jTq/QZo2n8NfkX6+xrUd3zh1aofG8CVa7WlAnJyMbmtA4Zf6/Eu7QJY0vBww6pS1ncjKyoR9y9mlhgNCHOI05rLtbcgaz2gHP0J1HYDmeazyUuVgXvZudaUqb2j6XLgzox/zqgs6AUk1mwq+j4mhXC/aov5/gPE7iLOrVJD8UbCdzEbfcoY7rlIroFAofMtOk2vOqttI/PMJ7rwPF1ndcQou+uKoZbWpBXuCKFumm9ra9k7do9Ztp0CrGR3VVUmszGjJHK3t6NWIaUZ1sCSeVCtZImW3jKnvmvtGOaDrqTDO1o78f+3y3DgQYAOWbYOA1MF3pAAAAAElFTkSuQmCC">
+    </fieldset>
+</form>
+
+                </div>
+            </div>
+        </header>
+
+        <div class="search-suggest__wrapper">
+        </div>
+
+        <div class="container-fluid">
+            
+        </div>
+
+        <section class="content">
+            
+
+
+
+
+
+
+
+
+<div class="product-container container-fluid">
+    <div class="product-info row">
+        <h1 class="featured-title col-12">TACLANE-1G (KG-175G) Encryptor</h1>
+        <div class="col-lg-6 col-sm-12">
+            <div class="product-gallery-image">
+<img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/taclane-1g-product-cut-out-full-front.ashx?h=503&amp;w=894&amp;la=en&amp;hash=2857DFD3828DE45762A0DC3D79540455" data-caption="Cyber and Electronic Warfare Systems - TACLANE-1G (KG-175G) Encryptor Front - Image" tabindex="0" height="503" alt="Cyber and Electronic Warfare Systems - TACLANE-1G (KG-175G) Encryptor Front - Image" title="Cyber and Electronic Warfare Systems - TACLANE-1G (KG-175G) Encryptor Front - Image" width="894" class="product-image" />            </div>
+        </div>
+        <div class="product-description col-lg-6 col-sm-12">
+                            <h3 class="product-headline">The First Cyber Defense-Capable HAIPE® at Gigabit Speeds - <i>Now Advanced Cryptographic Capabilities (ACC) Compliant</i></h3>
+                <div class="product-header"><p>Networks today carry more traffic, are connected to more devices and are under siege from cyber attacks more than even before. In response to these evolving cybersecurity threats, General Dynamics has developed the TACLANE&reg;-1G (KG-175G). The TACLANE-1G is a smaller, more power efficient 1 Gb/s high-speed and Cyber-Defense capable network encryptor. The TACLANE-1G is ruggedized for both tactical and strategic environments and NSA certified to protect information classified Top Secret SCI and below. The TACLANE-1G is <a href="/encryption/taclane-network-encryption/taclane-software-features">Agile VLAN-capable</a>&nbsp;and can accept <a href="/products/encryption/taclane-network-encryption/taclane-trusted-sensor-software">TACLANE Trusted Sensor Software </a>to improve network sensing capabilities.</p>
+<p><span>New <a href="/encryption/cyber-customer-support/cyber-software-request-form">R4.3 software upgrade</a>&nbsp;provides modernized cryptographic algorithms to defend against advanced cyber threats and Key Management Infrastructure (KMI) Over-the-Network Keying (OTNK) support for faster, simpler and safer operations.</span></p>
+<p><span style="color: black;">Dynamic Connections brings over 500 security experts together to discuss and discover how to best secure classified information at the highest level of security to defend against dynamic threats.&nbsp;<a rel="noopener noreferrer" href="https://web.cvent.com/event/a02a3ca8-3649-4207-9fce-89ee22f924c9/summary" target="_blank">Register today</a>.</span></p></div>
+                <div class="product-features"></div>
+            
+        <div class="on-page-button">
+<a href="/cyber/contact-us" class="button" >Contact Us</a>        </div>
+        <div class="on-page-button">
+<a href="/cyber/sign-up-for-email-updates" class="link--featured" >Subscribe</a>        </div>
+        <div class="on-page-button">
+<a href="https://web.cvent.com/event/a02a3ca8-3649-4207-9fce-89ee22f924c9/summary" class="link--featured" rel="noopener noreferrer" target="_blank" >Register Now for Dynamic Connections 2024</a>        </div>
+
+        </div>
+    </div>
+    <div class="row">
+        
+
+        
+
+<hr class="horizontal-separator">
+
+
+
+<div class="product-carousel-container">
+    <div class="carousel-tiles-container">
+        <div class="carousel-row">
+                <div class="carousel-tile">
+                            <a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/taclane-1g-product-cut-out-full-front.ashx" data-lity>
+            <div class="cta__image">
+                <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/taclane-1g-product-cut-out-full-front.ashx?h=503&amp;w=894&amp;la=en&amp;hash=2857DFD3828DE45762A0DC3D79540455" height="503" width="894" alt="Cyber and Electronic Warfare Systems - TACLANE-1G (KG-175G) Encryptor Front - Image" title="Cyber and Electronic Warfare Systems - TACLANE-1G (KG-175G) Encryptor Front - Image" />
+            </div>
+        </a>
+
+                </div>
+                <div class="carousel-tile">
+                            <a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/cyber-taclane-1g.ashx" data-lity>
+            <div class="cta__image">
+                <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/cyber-taclane-1g.ashx?h=932&amp;w=1400&amp;la=en&amp;hash=CA46A0CCA7ACA31818C8BE05BCC18585" height="932" width="1400" alt="Cyber and Electronics Warfare Systems - TACLANE-1G (KG-175G) Encryptor" title="Cyber and Electronics Warfare Systems - TACLANE-1G (KG-175G) Encryptor" />
+            </div>
+        </a>
+
+                </div>
+                <div class="carousel-tile">
+                            <a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/taclane-1g-product-cutout-back.ashx" data-lity>
+            <div class="cta__image">
+                <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/taclane-1g-product-cutout-back.ashx?h=503&amp;w=894&amp;la=en&amp;hash=07377F9FCF74412006086624CB5C8B97" height="503" width="894" alt="TACLANE 1G - Product cut-out Back" title="TACLANE 1G - Product cut-out Back" />
+            </div>
+        </a>
+
+                </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <hr class="horizontal-separator">
+    </div>
+ </div>
+
+
+
+    <div class="cta cta--full-width " >
+        <div class="cta__image col-lg-6 col-md-12">
+<img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/encryption/2-taclane_1200x675.ashx?h=675&amp;w=1200&amp;la=en&amp;hash=D8234850423C16E6BD9202E30096D517" height="675" width="1200" alt="Animated graphic depicting TACLANE-Nano" />        </div>
+        <div class="col-lg-6 col-md-12">
+            <div class="cta__body">
+                <h3>Secure Mobile Communications at the Tactical Edge</h3>
+
+                <div class="cta__copy"><h4>Introducing TACLANE<sup>&reg;</sup>-Nano: The Smallest, Lightest Certified HAIPE<sup>&reg;</sup> for Secure Tactical Communications</h4>
+<p><span>TACLANE-Nano </span><span>is the new small form factor </span><span>addition</span><span> to the TACLANE family of &nbsp;HAIPE </span><span>encryptors</span><span>. Offering 200 Mb/s aggregate throughput and power options, the Nano provides end-to-end secure voice, video and data in mobile environments.</span></p>
+<p><a href="/products/encryption/taclane-network-encryption/taclane-nano-kg-175n-encryptor" class="link--featured">LEARN MORE</a></p></div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="cta cta--full-width " >
+        <div class="cta__image col-lg-6 col-md-12">
+<img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-flex/taclaneflexinfographic_web0725.ashx?h=768&amp;w=1280&amp;la=en&amp;hash=69872210300500BD6DBCE9CF29240689" height="768" width="1280" alt="TACLANE FLEX Infographic Gif" title="TACLANE FLEX Infographic Gif" />        </div>
+        <div class="col-lg-6 col-md-12 col order-md-last order-lg-first">
+            <div class="cta__body">
+                <h3>The Next-Gen Crypto Modernization Solution is Here!</h3>
+
+                <div class="cta__copy"><h5 style="font-weight:600;color:#00338E;font-size:1.8rem;">It's Time to Transition to TACLANE<sup>&reg;</sup>-FLEX, the Smallest, Lightest, Most Efficient 2 Gb/s Aggregate HAIPE</h5>
+<p>TACLANE-FLEX is the next generation product in a TRUSTED encryption portfolio. Designed for EFFICIENT performance and SWAP-C, the FLEX is SCALABLE to support tomorrow&rsquo;s mission requirements and ENHANCED with advanced security and user features.</p>
+<p><a href="/products/encryption/taclane-network-encryption/taclane-flex-175f-encryptor" class="link--featured">LEARN MORE</a></p></div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+<div class="accordion-flush grey-accordion-style first-tab-open" id="parentTabs-1cefc98856454edb9fb657ac8237ddbc">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="heading-98cbbf9e636c4f28b381c479de70d305">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tab-98cbbf9e636c4f28b381c479de70d305" aria-expanded="false" aria-controls="tab-98cbbf9e636c4f28b381c479de70d305">
+                    <span class="tab-text">Features</span>
+                    <span class="open-close-tab-icon"></span>
+                </button>
+            </h2>
+            <div id="tab-98cbbf9e636c4f28b381c479de70d305" class="accordion-collapse collapse" aria-labelledby="heading-98cbbf9e636c4f28b381c479de70d305" data-bs-parent="#parentTabs-1cefc98856454edb9fb657ac8237ddbc">
+                <div class="accordion-body row">
+                    <div class="col-md-12">
+<h3>Features</h3>
+<ul>
+    <li>NSA certified to protect information classified Top Secret and below</li>
+    <li>Increased processing speeds from the core to the edge of your network</li>
+    <li>Simultaneous HAIPE v4.2.5 certified and IPMEIR 1.0 compliant</li>
+    <li>Simultaneous Suite A/B without user intervention</li>
+    <li>2 Gb/s aggregate throughput</li>
+    <li>Ruggedized for both tactical and strategic environments</li>
+    <li>Low latency</li>
+    <li><span data-redactor-tag="u"><a href="/encryption/taclane-network-encryption/taclane-software-features">Agile VLAN</a></span> capable to support load balancing and redundant fail over</li>
+    <li><span data-redactor-tag="u"><a href="/products/encryption/taclane-network-encryption/taclane-trusted-sensor-software">TACLANE Trusted Sensor software</a>&nbsp;</span>supports trusted packet sensing and reporting</li>
+    <li>Low size, weight and power (SWaP)</li>
+    <li>Suite B IPMEIR providing interoperability with commercial encryptors</li>
+    <li>Interoperable with all HAIPE versions</li>
+    <li><span data-redactor-tag="u"><a href="/products/encryption/encryptor-management/gem-one-encryptor-manager">GEM One remote management</a></span></li>
+    <li>Familiar TACLANE user interface</li>
+    <li>Rack mountable (2 across in standard 19&rdquo; rack)</li>
+    <li>Field tamper recoverable</li>
+    <li>Trade-in program available (see "Literature &amp; Pricing" tab)</li>
+    <li><span>Advanced Cryptographic Capabilities (ACC) Compliant</span></li>
+    <li><span>KMI Over-the-Network Keying (OTNK)</span></li>
+    <li><span><a href="/products/encryption/taclane-network-encryption/taclane-universal-rack-mount-shelf-kit">NEW! TACLANE Universal Rack Mount Shelf Kit</a> -&nbsp;specifically designed, tested, and validated for use with TACLANE-1G</span></li>
+</ul>
+<h3>Optional Feature Enhancements</h3>
+<p><strong data-redactor-tag="strong"><span data-redactor-tag="u"><a href="/encryption/taclane-network-encryption/taclane-software-features">Agile VLAN Software</a></span></strong>- Enables use of HAIPE security features on Layer 2 VLAN / Non-IP Ethernet traffic while simultaneously supporting standard HAIPE encryption of IP traffic. Benefits include:</p>
+<ul>
+    <li>Elimination of GRE tunnels</li>
+    <li>Bandwidth efficiency</li>
+    <li>Redundancy</li>
+    <li>Load balancing</li>
+</ul>
+<p><strong data-redactor-tag="strong"><a href="/products/encryption/taclane-network-encryption/taclane-trusted-sensor-software">TACLANE Trusted Sensor (TTS) Software</a></strong> - As cyber attacks become more sophisticated and frequent, addtional security services are required to protect and defend networks and information. The TACLANE Trusted Sensor Software provides this additional security by adding intrusion detection and intrusion prevention capabilities to the TACLANE encryptor. With this new software, all IP packets are inspected for malicious data using Deep Packet Inspection (DPI) and alerts are generated upon signature match. In addition to inspection, the TACLANE Trusted Sensor Software provides netflow and traffic pattern statistics. These additional features aid network administrators in understanding the overall health of the system, enables them to fine tune their filtering and reaction to attacks, as well as provides greater Defense-in-Depth in a cost effective manner. In addition TACLANE encryptors enabled with TACLANE Trusted Sensor Software can be used as a HAIPE&reg; encryptor with sensing or in a "sensor only" mode. A key benefit of adding sensing capabilities to the TACLANE is that rules sets - both open source and government classified - can be utilized. TACLANE Trusted Sensor Software is NSA approved and available for purchase today for the TACLANE-1G.</p>
+<p><em>TACLANE and GEM One are trademarks of General Dynamics. HAIPE is a registered trademark of the National Security Agency. All other product and service names are the property of their respective owners.</em></p>
+</div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="heading-cbb3266a11dc45c6be1f3d1f3a2f0128">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tab-cbb3266a11dc45c6be1f3d1f3a2f0128" aria-expanded="false" aria-controls="tab-cbb3266a11dc45c6be1f3d1f3a2f0128">
+                    <span class="tab-text">Specifications</span>
+                    <span class="open-close-tab-icon"></span>
+                </button>
+            </h2>
+            <div id="tab-cbb3266a11dc45c6be1f3d1f3a2f0128" class="accordion-collapse collapse" aria-labelledby="heading-cbb3266a11dc45c6be1f3d1f3a2f0128" data-bs-parent="#parentTabs-1cefc98856454edb9fb657ac8237ddbc">
+                <div class="accordion-body row">
+                    <div class="col-md-12">
+<h3>Specifications</h3>
+<table>
+    <thead>
+        <tr>
+            <td><strong>TACLANE-1G Encryptor Data Sheet</strong></td>
+            <td><span data-redactor-tag="u"><a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/pdf/brochures/cyber-taclane-1g-datasheet.ashx" target="_blank">View Document</a></span></td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong data-redactor-tag="strong">Size</strong></td>
+            <td>1.71&rdquo; (1U) H x 8.6&rdquo; W x 12.5&rdquo; D 19&rdquo;<br />
+            Rack Mountable, 2 Across, 1U<br />
+            &lt; 8 lbs</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">Power</strong></td>
+            <td>&lt; 40 Watts<br />
+            Lithium 3.6V for extreme environments<br />
+            User-replaceable battery<br />
+            Standard Alkaline AA battery for benign environments<br />
+            Passively cooled via natural convection<br />
+            MIL-STD 461E EMI-compliant power supply included</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">Performance</strong></td>
+            <td>2 Gb/s IP Throughput (Aggregate)<br />
+            Supports Jumbo Packets<br />
+            Supports 4096, duplex SAs<br />
+            Supports 16,000, Remote Networks/Hosts</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">Environmental</strong></td>
+            <td>MIL-STD-810G<br />
+            Operating temp: -40&deg;C to +52&deg;C (-40&deg;F to 126&deg;F)<br />
+            Storage temp: -40&deg;C to +71&deg;C (-40&deg;F to 160&deg;F)<br />
+            95% humidity (non-condensing)<br />
+            MIL-STD 810 (shock, vibration, sand/dust, rain, altitude)<br />
+            MIL-STD 167-1 (vibration)<br />
+            MIL-STD 901D (Navy hammer shock)<br />
+            MIL-STD 461E (electromagnetic compatibility)</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">Altitude</strong></td>
+            <td>Storage/transit:1,500 ft, below sea level to 60,000 ft above sea level<br />
+            Operational: 1,500 ft below sea level to 50,000 ft above sea level</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">EMI / TEMPEST</strong></td>
+            <td>In accordance with NSTISSAM TEMPEST/1-92 Level 1</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">Reliability</strong></td>
+            <td>250,000 Hrs Mean Time Between Failure (MTBF)</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">Interfaces</strong></td>
+            <td><strong data-redactor-tag="strong">PT and CT Data Ports: </strong><br />
+            10/100/1000 Base-T (RJ-45) auto negotiation<br />
+            1000 Base-SX (LC) Standard KG-175GM (Multi-Mode optics)<br />
+            1000 Base-LX (LC) Optional KG-175GS (Single Mode optics, Intermediate Range)<br />
+            <strong data-redactor-tag="strong">Console: </strong><br />
+            10/100 Base-T (RJ-45) auto negotiation<br />
+            Standard DS-101 Key Fill Port<br />
+            Key Fill Bus Capability*<br />
+            Primary Power 12VDC<br />
+            Remote zeroize input</td>
+        </tr>
+        <tr>
+            <td><strong data-redactor-tag="strong">Standards Compliance</strong></td>
+            <td>
+            <p>HAIPE v4.2.5<br />
+            IPMEIR v1.0<br />
+            HAIPE VLAN<br />
+            ACC and KMI OTNK</p>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>Keying</strong></td>
+            <td><span style="color: #211d1e;">Supports HAIPE to HAIPE Keying, APPK/ PPK, FIREFLY, Enhanced FIREFLY, Internet Key Exchange (IKE) v1/v2, Unclassified/Classified Device Generated Shared Key (DGSK), ACC, OTNK (KMI enabled)</span></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="heading-8d4647d62c884e0d90da8881a52b7ad7">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tab-8d4647d62c884e0d90da8881a52b7ad7" aria-expanded="false" aria-controls="tab-8d4647d62c884e0d90da8881a52b7ad7">
+                    <span class="tab-text">Customer Support & Training</span>
+                    <span class="open-close-tab-icon"></span>
+                </button>
+            </h2>
+            <div id="tab-8d4647d62c884e0d90da8881a52b7ad7" class="accordion-collapse collapse" aria-labelledby="heading-8d4647d62c884e0d90da8881a52b7ad7" data-bs-parent="#parentTabs-1cefc98856454edb9fb657ac8237ddbc">
+                <div class="accordion-body row">
+                    <h3>24/7 Customer Support</h3>
+<p><span>You are never alone when you partner with General Dynamics to secure your critical information. With the largest deployed base of NSA-certified encryptors worldwide, General Dynamics is committed to support our customers worldwide with a 24/7 technical Help Desk.</span></p>
+<p><strong data-redactor-tag="strong">Help Desk</strong> &mdash; Contact our technical Help Desk 24 hours a day / 7 days a week:<br />
+877-230-0236</p>
+<p>Our Infosec support page is designed to make it easy for customers to access the information they need. Please visit <a href="/encryption/cyber-customer-support">www.gdmissionsystems.com/infosecsupport</a> for the following support features:&nbsp;</p>
+<ul>
+    <li><strong data-redactor-tag="strong"><a href="/cyber/sign-up-for-email-updates">Product Update Notifications</a></strong> &mdash; Sign up to receive newsletters and product update information via E-mail</li>
+    <li><strong data-redactor-tag="strong"><a rel="noopener noreferrer" rel="noopener noreferrer" href="http://infosecsupport.gdc4s.com/" target="_blank">Warranty Status</a></strong> &mdash; Enter the serial number of your encryption device to find out the date your warranty or maintenance expires</li>
+    <li><strong data-redactor-tag="strong"><a rel="noopener noreferrer" rel="noopener noreferrer" href="http://infosecsupport.gdc4s.com/" target="_blank">Depot Status</a></strong>&mdash; Track your encryptor through the depot</li>
+    <li><strong data-redactor-tag="strong"><a rel="noopener noreferrer" rel="noopener noreferrer" href="http://infosecsupport.gdc4s.com/" target="_blank">Order Status</a></strong>&mdash; Track the status of your orders</li>
+    <li><strong data-redactor-tag="strong"><a href="/encryption/cyber-customer-support/cyber-software-request-form">Software Requests</a></strong> &mdash; TACLANE encryptors are Field Software Upgradeable locally, via GEM One or the TACLANE Configuration Tool (TCT).  To request software upgrades for TACLANE, GEM One software or Computer Based Tutorials (CBTs), use this link.  </li>
+</ul>
+<h3>TACLANE Encryptor Training
+</h3>
+<p>The <a href="/encryption/taclane-network-encryption/taclane-encryptor-training">TACLANE Encryptor Operator Training</a>&nbsp;course is a four-day course offered in both our Scottsdale, AZ and Annapolis Junction, MD facilities. The course combines classroom presentations and hands-on-exercises designed to teach you how to install, configure and maintain the <a href="/products/encryption/taclane-network-encryption/taclane-flex-175f-encryptor">TACLANE-FLEX (KG-175F)</a>, <a href="/products/encryption/taclane-network-encryption/taclane-nano-kg-175n-encryptor">TACLANE-Nano (KG-175N)</a>, <a href="/products/encryption/taclane-network-encryption/taclane-micro-kg-175d-encryptor">TACLANE-Micro (KG-175D)</a>, <a href="/products/encryption/taclane-network-encryption/taclane-1g-kg-175g-encryptor">TACLANE-1G (KG-175G)</a>&nbsp;and <a href="/products/encryption/taclane-network-encryption/taclane-10g-kg-175g-encryptor">TACLANE-10G (KG-175X) </a>encryptors in a practical operational environment. The course also includes a complete module of training of our GEM&reg; One encryptor manager software. Students who pass the short written and practical exam at the end of the course will receive a certificate.
+</p>
+<p><a href="/encryption/taclane-network-encryption/taclane-encryptor-training"><strong>Click Here To Learn More</strong></a>
+</p>
+<h3>TACLANE Trusted Sensor Software Training
+</h3>
+<p>The <a href="/encryption/taclane-network-encryption/taclane-trusted-sensor-software-training">TACLANE Trusted Sensor Software Training</a>&nbsp;course is a one-day course offered at our Annapolis Junction, MD and Scottsdale, AZ facilities. This hands-on course provides in-depth knowledge and training needed to activate, configure and maintain the TACLANE Trusted Sensor Software to identify and mitigate network intrusions.
+Topics covered include cybersecurity principles, rule generation, alert configuration, and modes of operation. Students who pass the short written and practical exam at the end of the course will receive a certificate.
+</p>
+<p><a href="/encryption/taclane-network-encryption/taclane-trusted-sensor-software-training"><strong>Click Here To Learn More</strong></a>
+</p>
+<p><strong>Register Today</strong> - Complete our <a rel="noopener noreferrer" rel="noopener noreferrer" href="https://taclanetrainingregistration.questionpro.com/" target="_blank">online registration form</a>.
+</p>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="heading-cbe5f2fd37464c9f93fb2197c051175a">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tab-cbe5f2fd37464c9f93fb2197c051175a" aria-expanded="false" aria-controls="tab-cbe5f2fd37464c9f93fb2197c051175a">
+                    <span class="tab-text">Literature & Pricing</span>
+                    <span class="open-close-tab-icon"></span>
+                </button>
+            </h2>
+            <div id="tab-cbe5f2fd37464c9f93fb2197c051175a" class="accordion-collapse collapse" aria-labelledby="heading-cbe5f2fd37464c9f93fb2197c051175a" data-bs-parent="#parentTabs-1cefc98856454edb9fb657ac8237ddbc">
+                <div class="accordion-body row">
+                    <div class="col-md-12">
+<h3><span data-redactor-tag="strong">Literature</span></h3>
+<ul>
+    <li><span data-redactor-tag="u"><a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/pdf/brochures/cyber-taclane-1g-datasheet.ashx" target="_blank">TACLANE-1G Datasheet [PDF]</a></span></li>
+    <li><span data-redactor-tag="u"><a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/pdf/stencils/gd-secure-products-stencils.ashx">Product Visio Stencils [Zip File]</a></span></li>
+    <li><a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/pdf/brochures/cyber-taclane-trusted-sensor-software-tts-datasheet.ashx" target="_blank">TACLANE Trusted Sensor Datasheet [PDF]</a></li>
+    <li><a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/pdf/brochures/cyber-taclane-agile-vlan-brochure.ashx" target="_blank">Agile VLAN Datasheet [PDF]</a></li>
+</ul>
+<h3>News</h3>
+<p><a href="https://gdmissionsystems.com/newsroom/news-feed?page=0&amp;tags=Cyber%20Defense%20Products&amp;types=&amp;years=&amp;months=">Click here</a> to read the latest news on our Cyber defense products.</p>
+<h3>Pricing</h3>
+<p>To see our TACLANE-1G pricing list, please <a href="/cyber/contact-us">contact us.</a></p>
+</div>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="heading-1570a619714e42d79256ed1f6099620b">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tab-1570a619714e42d79256ed1f6099620b" aria-expanded="false" aria-controls="tab-1570a619714e42d79256ed1f6099620b">
+                    <span class="tab-text">TACLANE Approved Products (APL)</span>
+                    <span class="open-close-tab-icon"></span>
+                </button>
+            </h2>
+            <div id="tab-1570a619714e42d79256ed1f6099620b" class="accordion-collapse collapse" aria-labelledby="heading-1570a619714e42d79256ed1f6099620b" data-bs-parent="#parentTabs-1cefc98856454edb9fb657ac8237ddbc">
+                <div class="accordion-body row">
+                    <p>It is important for users to ensure their TACLANE-based security solutions are integrated and used with approved ancillary equipment to comply with mission requirements. By using ancillary equipment that has been tested and validated by General Dynamics for use with TACLANE devices reduces risks associated with interoperability, redundancy, environmental factors and even warranty coverage. Please refer to the TACLANE Approved Products List (APL) for a complete list of tested and approved ancillary items available for purchase and supported by General Dynamics. If you have a requirement for an item that is not listed, please <a href="/cyber/contact-us">contact us.</a></p>
+<p> </p>
+<p><a href="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/pdf/data-sheets/taclane-approved-products-list-catalog.ashx" target="_blank" class="link--featured">DOWNLOAD THE TACLANE APL Catalog</a></p>
+<p> </p>
+<table>
+    <tbody>
+        <tr>
+            <td style="text-align:center;"> <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-approved-products-list/taclane-approved-stamp-color.ashx?h=117&amp;w=200&amp;hash=FC6158E0F521C70E402A2C3E06902723" style="height: 117px; width: 200px;"></td>
+            <td>
+            <h4 style="color: #003087;">TACLANE Approved Products</h4>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"><img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-universal-rack/d-tl-rackmountshelf-2-pri.ashx" style="height: 61px; width: 160px;" alt="TACLANE Universal Rack Shelf Kit"> </td>
+            <td>
+            <p><strong><a href="/products/encryption/taclane-network-encryption/taclane-universal-rack-mount-shelf-kit">TACLANE Universal Rack Mount Shelf Kit </a></strong><br>
+            Standard 19” rack mount shelf includes adjustable ears for full extension of up to 24”-30”D and includes hardware to securely hard-mount a combination of TACLANE products including power supplies. </p>
+            <br>
+            <p><em>P/N: TLUR-KIT</em></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"> <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-universal-rack/large-qd(1).ashx?h=69&amp;w=110&amp;hash=74D6E80DA8CCFED75A49ADE158B937F2" style="height: 69px; width: 110px;" alt="TACLANE Universal Rack Large Quick Disconnect "></td>
+            <td>
+            <p><strong><a href="/products/encryption/taclane-network-encryption/taclane-universal-rack-mount-shelf-kit">TACLANE Universal Rack Mount Shelf – Large Quick Disconnect Accessory</a></strong><br>
+            Optional tray enables quick, easy mounting of (1) TACLANE-1G (KG-175G) encryptor per tray. Two Large Disconnect Accessory trays can be accommodated on the TACLANE Universal Rack Mount Shelf.</p>
+            <br>
+            <p><em>P/N: TLUR-LQD</em></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"> <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-universal-rack/power-supply-qd.ashx?h=75&amp;w=117&amp;hash=C005A6E707E077912BCD68A92C78612B" style="height: 75px; width: 117px; left: 212.594px; top: 853px;" alt="TACLANE Universal Rack Power Supply Quick Disconnect "></td>
+            <td>
+            <p> <strong><a href="/products/encryption/taclane-network-encryption/taclane-universal-rack-mount-shelf-kit">TACLANE Universal Rack Mount Shelf – Power Supply Quick Disconnect Accessory</a></strong><br>
+            Optional tray enables quick, easy mounting of (1) power supply supporting TACLANE-1G (KG-175G)</p>
+            <br>
+            <p><em>P/N: LUR-PWQD</em></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"><img height="85" alt="TACLANE-1G CIK- TACLANE APL" width="100" src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/taclane-1g-cik.ashx?h=85&amp;w=100&amp;hash=7A9D3F598A43AF8959CF2216A2658355"> </td>
+            <td><strong>TACLANE-1G CIK</strong><br>
+            <em>P/N: 1G-101B</em><br>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"> <img height="62" alt="RJ45 10-100-1000 BaseT Cable - TACLANE-1G - TACLANE APL" width="151" src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/rj45-10-100-1000-baset-cable.ashx?h=62&amp;w=151&amp;hash=27FACC0D30DA51351A16A2488FAF4B84"></td>
+            <td><strong>RJ45 10/100/1000 BaseT Cable</strong><br>
+            <em>P?N: 1G-105A</em><br>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"><img height="61" alt="Fiber Optic Cable TACLANE1G Single Mode - TACLANE APL" width="149" src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/fiber-optic-cable-taclane1g-single-mode.ashx?h=61&amp;w=149&amp;hash=3C3854510F7B20B9E5CE26C8A29E4918"> </td>
+            <td><strong>Fiber Optic Cable (TACLANE-1G) (Single Mode)</strong><br>
+            <em>P/N: 1G-SMC</em></td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"><img height="62" alt="Fiber Optic Cable TACLANE1G Multi Mode - TACLANE APL" width="149" src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/fiber-optic-cable-taclane1g-multi-mode.ashx?h=62&amp;w=149&amp;hash=7FBA7B40CDF3B968A9B48A1AF498B403"> </td>
+            <td><strong>Fiber Optic Cable (TACLANE-1G) (Multi Mode)</strong><br>
+            <em>P/N: 1G-MMC</em></td>
+        </tr>
+        <tr>
+            <td style="text-align:center;"><img height="62" alt="AC Power Adapter (TACLANE-1G) - TACLANE APL" width="149" src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-1g/ac-power-adapter-taclane1g.ashx?h=62&amp;w=149&amp;hash=2E05E9D2023B851ED9A162DE4D2401A6"> </td>
+            <td><strong>AC Power Adapter (TACLANE-1G)</strong><br>
+            <em>P/N: 1G-PWR</em></td>
+        </tr>
+    </tbody>
+</table>
+<p> </p>
+<p><em>Items can be purchased on IDIQ or directly from General Dynamics Mission Systems. For more information please contact our INFOSEC team at (781) 410-9400, (888) 897-3148 or <a href="/cyber/contact-us">by filling out our form.</a></em></p>
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="heading-efe339ad7f08493198f0a5e859adb9d8">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tab-efe339ad7f08493198f0a5e859adb9d8" aria-expanded="false" aria-controls="tab-efe339ad7f08493198f0a5e859adb9d8">
+                    <span class="tab-text">Compare TACLANE Encryptors</span>
+                    <span class="open-close-tab-icon"></span>
+                </button>
+            </h2>
+            <div id="tab-efe339ad7f08493198f0a5e859adb9d8" class="accordion-collapse collapse" aria-labelledby="heading-efe339ad7f08493198f0a5e859adb9d8" data-bs-parent="#parentTabs-1cefc98856454edb9fb657ac8237ddbc">
+                <div class="accordion-body row">
+                    <h3>Which TACLANE Is Right For Your Mission?</h3>
+<p>Certified to protect information classified Top Secret/SCI and below, the TACLANE portfolio extends from ruggedized, small form factor Inline Network Encryptors (INE) to high performance encryption platforms (200 Mb/s to 20 Gb/s aggregate throughput). Compare our TACLANE network encryptors and see which one is best for your mission.</p>
+<p><a href="/encryption/taclane-network-encryption/compare-encryptors" class="link--featured"><strong>Compare TACLANE Encryptors</strong></a></p>
+                </div>
+            </div>
+        </div>
+</div>
+
+
+    <hr class="horizontal-separator">
+    <div class="related-products col-12">
+        <h2 class="featured-title">Related Products</h2>
+
+        <div class="row">
+            <div class="related-product col-lg-3 col-sm-6">
+                <a href="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-10g-kg-175g-encryptor">
+                    <figure class="related-products-image-container">
+                        <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-10g/gd-taclane-10g-sideview-full-image.ashx?h=250&amp;w=444&amp;la=en&amp;bc=ffffff&amp;hash=F74415E7943164AF6B6166E240811CC8" height="503" width="894" title="Cyber and Electronic Warfare Systems - Taclane 10G Side - Image" alt="Cyber and Electronic Warfare Systems - Taclane 10G Side - Image" />
+                    </figure>
+                </a>
+                <h4>
+                    <a href="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-10g-kg-175g-encryptor">
+TACLANE-10G (KG-175X) Encryptor                    </a>
+                </h4>
+            </div>
+            <div class="related-product col-lg-3 col-sm-6">
+                <a href="https://gdmissionsystems.com/products/encryption/encryptor-management/gem-one-encryptor-manager">
+                    <figure class="related-products-image-container">
+                        <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/encryptor-management/gem-one-encryptor-manager-carousel-1.ashx?h=250&amp;w=444&amp;la=en&amp;bc=ffffff&amp;hash=920090B51E573FFF0F74460D203B8AAC" height="503" width="894" title="Cyber and Electronic Warfare Systems- GEM One Encryptor Manager Carousel 1 - Image" alt="Cyber and Electronic Warfare Systems- GEM One Encryptor Manager Carousel 1 - Image" />
+                    </figure>
+                </a>
+                <h4>
+                    <a href="https://gdmissionsystems.com/products/encryption/encryptor-management/gem-one-encryptor-manager">
+GEM One Encryptor Manager                    </a>
+                </h4>
+            </div>
+            <div class="related-product col-lg-3 col-sm-6">
+                <a href="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-flex-175f-encryptor">
+                    <figure class="related-products-image-container">
+                        <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/taclane-flex/taclane-flex-no-serial.ashx?h=250&amp;w=444&amp;la=en&amp;bc=ffffff&amp;hash=D574A7269194961A18276D07B0AAD3B5" height="503" width="894" alt="taclane-flex-kg-175f" />
+                    </figure>
+                </a>
+                <h4>
+                    <a href="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-flex-175f-encryptor">
+TACLANE-FLEX (KG-175F) Encryptor                    </a>
+                </h4>
+            </div>
+            <div class="related-product col-lg-3 col-sm-6">
+                <a href="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-nano-kg-175n-encryptor">
+                    <figure class="related-products-image-container">
+                        <img src="/-/media/general-dynamics/cyber-and-electronic-warfare-systems/images/encryption/taclane_nano-hand-cutout-02.ashx?h=250&amp;w=639&amp;la=en&amp;bc=ffffff&amp;hash=AF8A51BD095D0887074D270D896CA396" height="350" width="894" title="TACLANE Nano in Hand Cut-out" alt="TACLANE Nano in Hand Cut-out" />
+                    </figure>
+                </a>
+                <h4>
+                    <a href="https://gdmissionsystems.com/products/encryption/taclane-network-encryption/taclane-nano-kg-175n-encryptor">
+TACLANE-Nano (KG-175N) Encryptor                    </a>
+                </h4>
+            </div>
+        </div>
+    </div>
+
+    </div>
+</div>
+
+
+
+        </section>
+
+        <div class="container-fluid">
+            
+        </div>
+
+        <footer>
+            
+
+<div class="centered-container">
+    <div class="navColumns row">
+        <div class="generalColumn col-lg-3 col-md-12 js-navigation-results" data-endpoint="/API/Global/NavigationSearch" data-path="{D9C0673D-686B-4553-9C66-95D85E3E4D19}">
+        </div>
+
+        <div class="generalColumn col-lg-3 col-md-12 js-navigation-results" data-endpoint="/API/Global/NavigationSearch" data-path="{5C058A70-13FA-4CCE-9A1A-A335B295DDD0}">
+        </div>
+
+        <div class="generalColumn col-lg-3 col-md-12 js-navigation-results" data-endpoint="/API/Global/NavigationSearch" data-path="{E9BD1E76-B849-4B3C-A1B1-634521EAFF2B}">
+        </div>
+
+        <div class="generalColumn col-lg-3 col-md-12 js-navigation-results" data-endpoint="/API/Global/NavigationSearch" data-path="{2423A8D6-7E12-4A73-9AB7-E86F3B2AA6AF}">
+        </div>
+    </div>
+</div>
+
+<div class="legalRow col-12">
+    <div class="row centered-container">
+        <div class="copyLeft col-lg-6 col-md-12">
+            <p>
+                    Copyright 2024 General Dynamics Mission Systems, Inc.
+            </p>
+        </div>
+
+        <div class="linksRight col-lg-6 col-md-12 js-navigation-results" data-endpoint="/API/Global/NavigationSearch" data-path="{85CE0351-42C6-4579-9480-FE66F778CF5A}">
+        </div>
+    </div>
+</div>
+
+<div class="businessColumn col-12">
+    <div class="row centered-container">
+        <div class="leftTitle col-lg-6 col-sm-12">
+            A General Dynamics Business
+        </div>
+        <div class="rightLink col-lg-6 col-sm-12">
+            <a href="https://www.gd.com/" >GD.COM</a>
+        </div>
+    </div>
+</div>
+
+
+        </footer>
+
+        
+    <div class="cookie-notice js-cookie-notice is-hidden">
+        <div class="row">
+            <div class="col-12">
+                <p class="cookie-notice__copy">
+                    We use cookies to enhance your website experience. By continuing to visit this site, you agree to our use of cookies.
+                    <a href="/about-us/site-terms-of-use" class=" cookie-notice__link" >Learn More</a>
+                </p>
+            </div>
+            <div class="col-12 justify-content-center cookie-notice__btn-container">
+                <button class="js-cookie-button cookie-notice__button--accept js-cookie-notice__button--accept">Accept</button>
+                <button class="js-cookie-button cookie-notice__button--decline js-cookie-notice__button--decline" href="">Decline</button>
+            </div>
+        </div>
+    </div>
+
+
+        
+    </div>
+</div>
+
+<div class="swiftype-searchOverlay"></div>
+
+
+
+<div class="scrollToTop" tabindex="0" title="Back to Top"></div>
+
+<div class="js-api-authentication" data-nonce="65d3f15d4cb447ad93d8ec18e602847e" data-signature="GCIjnDQp3qOzTSDqmBBUt5IwjcPYiXvEAIqeV+iBYZg=" data-timestamp="2024-02-22T03:33:47.3619000Z"></div>
+
+
+
+
+    
+    
+</body>
+</html>
